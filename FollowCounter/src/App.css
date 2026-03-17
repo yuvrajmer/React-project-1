@@ -1,0 +1,113 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Body */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f5f7fa;
+}
+
+/* Container */
+.main-container {
+  width: 650px;
+}
+
+/* Card */
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Left (Profile Image) */
+.left {
+  margin-right: 30px;
+}
+
+.profile-pic {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: #d1d5db;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 18px;
+  color: #555;
+}
+
+/* Right Section */
+.right {
+  flex: 1;
+}
+
+.user h2 {
+  font-size: 26px;
+  color: #222;
+}
+
+.address {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  gap: 40px;
+}
+
+.stats h3 {
+  font-size: 14px;
+  color: #888;
+  font-weight: 500;
+}
+
+.stats p {
+  font-size: 20px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* Button */
+.follow-btn {
+  position: absolute;
+  right: 30px;
+  top: 30px;
+
+  padding: 8px 18px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: none;
+
+  background-color: #2563eb;
+  color: white;
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+/* Hover */
+.follow-btn:hover {
+  background-color: #1e4ed8;
+}
+
+/* Optional: Following state style (if you add class later) */
+.follow-btn:active {
+  transform: scale(0.97);
+}

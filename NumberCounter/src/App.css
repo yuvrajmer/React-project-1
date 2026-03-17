@@ -1,0 +1,99 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Body */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f6f8;
+}
+
+/* Card */
+.box {
+  width: 360px;
+  padding: 25px;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Title */
+.box h1 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Counter */
+.count {
+  height: 90px;
+  width: 90px;
+  margin: 0 auto;
+  border-radius: 50%;
+  font-size: 28px;
+  font-weight: 600;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #e9ecef;
+  color: #333;
+}
+
+/* Buttons container */
+.button {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* Common button */
+.button button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* Add */
+.btn1 {
+  background-color: #28a745;
+  color: white;
+}
+
+.btn1:hover {
+  background-color: #218838;
+}
+
+/* Reset */
+.btn2 {
+  background-color: #007bff;
+  color: white;
+}
+
+.btn2:hover {
+  background-color: #0069d9;
+}
+
+/* Minus */
+.btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn:hover {
+  background-color: #c82333;
+}
